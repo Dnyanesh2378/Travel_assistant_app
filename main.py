@@ -3,8 +3,8 @@ from google import genai
 from datetime import date
 import time
 from dotenv import load_dotenv
-# load_dotenv(r"/Users/dnyaneshpatil/first chatbot/New_ain/.env")
 
+load_dotenv()
 client = genai.Client()
 
 st.title("🌎 MY VOYAGER ")
@@ -431,7 +431,7 @@ destination = st.text_input("Where you want to go :-")
 
 dept_date = st.date_input("Departure date", value=date(2026, 11, 27))
 #arrival_destination =  st.date_input("Arrival date", value=date(2026, 11, 27))
-along_with = st.radio("With whom are you travelling ?",("Family","friends","solo","girlfriend"))
+along_with = st.radio("With whom are you travelling ?",("Family","friends","solo"))
 days_travel = st.number_input("How many days:", min_value=1,max_value=30)
 budget = st.slider("Select your budget range",1,1000000)
 
