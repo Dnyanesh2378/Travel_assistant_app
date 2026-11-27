@@ -6,6 +6,10 @@ from dotenv import load_dotenv
 
 load_dotenv()
 client = genai.Client()
+st.set_page_config(
+    page_title="MY VOYAGER",
+    page_icon="🌎",  # Optional: sets the browser tab favicon
+)
 
 st.title("🌎 MY VOYAGER ")
 import streamlit as st
